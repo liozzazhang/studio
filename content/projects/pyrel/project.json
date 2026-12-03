@@ -19,9 +19,10 @@
   "category": "tools",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
-  "order": 180
+  "order": 180,
+  "disclosure": "summary-only"
 }

@@ -18,10 +18,11 @@
   "category": "visualization",
   "group": "engineering",
   "kind": "visualization",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
   "order": 150,
-  "featured": 60
+  "featured": 60,
+  "disclosure": "summary-only"
 }

@@ -19,10 +19,11 @@
   "category": "ai",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
   "order": 20,
-  "featured": 10
+  "featured": 10,
+  "disclosure": "summary-only"
 }

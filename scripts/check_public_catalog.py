@@ -6,7 +6,6 @@ import os
 import re
 import subprocess
 import time
-from collections import Counter
 from urllib.error import HTTPError
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -59,11 +58,18 @@ def main():
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         results = list(pool.map(verify, projects))
-    failures = Counter(reason for passed, reason in results if not passed)
-    failed = sum(failures.values())
-    if failed:
-        details = ", ".join(f"{reason}: {count}" for reason, count in sorted(failures.items()))
-        raise SystemExit(f'Public visibility check failed for {failed} catalog entries ({details}). Review the public snapshot before deployment.')
+    failures = [(item['slug'], reason) for item, (passed, reason) in zip(projects, results) if not passed]
+    if failures:
+        grouped = {}
+        for slug, reason in failures:
+            grouped.setdefault(reason, []).append(slug)
+        details = "; ".join(f"{reason}: {', '.join(slugs)}" for reason, slugs in sorted(grouped.items()))
+        raise SystemExit(
+            f'Public visibility check failed for {len(failures)} catalog entries ({details}). '
+            'GitHub Actions already passes github.token as STUDIO_GITHUB_TOKEN; there is no second token to add. '
+            'HTTP 404 means that token cannot see the repository as public. '
+            'Set visibility to private and disclosure to summary-only, or make the GitHub repository public.'
+        )
     print(f'Confirmed {len(projects)} public repositories; validated {private_count} explicitly disclosed private summaries.')
 
 

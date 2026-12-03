@@ -19,7 +19,7 @@
   "sub_category": "information",
   "group": "wow",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
@@ -37,5 +37,6 @@
       "Timer bars, icons, text, and voice display"
     ]
   },
-  "order": 140
+  "order": 140,
+  "disclosure": "summary-only"
 }

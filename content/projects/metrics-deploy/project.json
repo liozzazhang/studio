@@ -18,10 +18,11 @@
   "category": "observability",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
   "order": 30,
-  "featured": 40
+  "featured": 40,
+  "disclosure": "summary-only"
 }
