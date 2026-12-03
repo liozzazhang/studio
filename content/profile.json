@@ -45,7 +45,7 @@
   },
   "experience": [
     {
-      "period": {"zh": "2025.05 — 至今", "en": "2025.05 — Present"},
+      "period": {"zh": "2026.05 — 至今", "en": "2026.05 — Present"},
       "company": "Cisco",
       "role": {"zh": "Cloud Engineering Technical Leader", "en": "Cloud Engineering Technical Leader"},
       "team": {"zh": "团队 2 人", "en": "Team of 2"},
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "period": "2024.02 — 2025.05",
+      "period": "2024.02 — 2026.05",
       "company": "Cisco",
       "role": {"zh": "Cloud Leader, Engineering · Platform Automation", "en": "Cloud Leader, Engineering · Platform Automation"},
       "team": {"zh": "团队 8 人", "en": "Team of 8"},
