@@ -19,7 +19,7 @@
   "sub_category": "interface",
   "group": "wow",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
@@ -38,5 +38,6 @@
     ]
   },
   "order": 40,
-  "featured": 50
+  "featured": 50,
+  "disclosure": "summary-only"
 }

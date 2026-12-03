@@ -19,7 +19,7 @@
   "sub_category": "planning",
   "group": "wow",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
@@ -37,5 +37,6 @@
       "Player-triggered plan sharing and marking macros"
     ]
   },
-  "order": 120
+  "order": 120,
+  "disclosure": "summary-only"
 }

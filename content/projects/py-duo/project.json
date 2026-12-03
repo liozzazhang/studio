@@ -19,10 +19,11 @@
   "category": "security",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
   "order": 170,
-  "featured": 30
+  "featured": 30,
+  "disclosure": "summary-only"
 }

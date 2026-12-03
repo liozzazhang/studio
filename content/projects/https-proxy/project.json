@@ -19,9 +19,10 @@
   "category": "platform",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
-  "order": 100
+  "order": 100,
+  "disclosure": "summary-only"
 }

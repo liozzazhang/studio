@@ -19,7 +19,7 @@
   "sub_category": "information",
   "group": "wow",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
@@ -37,5 +37,6 @@
       "Profile import/export and diagnostics"
     ]
   },
-  "order": 130
+  "order": 130,
+  "disclosure": "summary-only"
 }

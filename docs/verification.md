@@ -1,5 +1,11 @@
 # Studio 改版验证
 
+## 2026-12-03 可见性
+
+GitHub 上 20 个仓库已变为私有，但目录仍标为公开。Pages 工作流已经把 `github.token` 传给 `STUDIO_GITHUB_TOKEN`；该令牌看不到这些私有仓库，检查得到 HTTP 404，部署停止。个人访问令牌即使能读到私有仓库，检查仍要求 `visibility == public`，不能代替把目录改成私有摘要。本次将这 20 个模块改为 `visibility: private`、`disclosure: summary-only`，并重新构建。
+
+## 2026-11-19 改版
+
 核对日期：2026-11-19（内容模块化、履历校准与简历下载）。
 
 ## 内容与结构

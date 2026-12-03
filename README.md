@@ -4,7 +4,7 @@
 
 站点地址：[liozzazhang.github.io/studio](https://liozzazhang.github.io/studio/) · [GitHub 仓库](https://github.com/liozzazhang/studio)。本次改版已于 2026-11-19 发布，桌面、手机及线上私有项目申请入口已核对。[部署记录](https://github.com/liozzazhang/studio/actions/runs/44481910241)。
 
-采用纯静态 HTML、CSS 与 JavaScript，通过 GitHub Pages 发布，无需 VM 或运行时后端。当前内容包含 **38 个仓库：30 个公开、8 个私有摘要，分为 8 类**；其中工程与参考项目 30 个，WoW 项目 8 个。
+采用纯静态 HTML、CSS 与 JavaScript，通过 GitHub Pages 发布，无需 VM 或运行时后端。当前内容包含 **38 个仓库：10 个公开、28 个私有摘要，分为 8 类**；其中工程与参考项目 30 个，WoW 项目 8 个。
 
 ## 页面与内容
 
@@ -96,6 +96,8 @@ python3 scripts/preview.py
 ## 自动发布与内容边界
 
 推送 `content/**`、共享模板、站点资源或构建脚本到 `main` 后，GitHub Actions 校验内容和公开仓库可见性、重新构建，并仅上传 `site/` 到 Pages，也支持手动触发。私有摘要必须显式声明 `summary-only`，发布检查不会下载其源码。公开项目变为私有或无法确认公开状态时，先调整其展示声明，再重新发布。
+
+发布检查用的是 Actions 自带的 `github.token`。工作流已经把它写入 `STUDIO_GITHUB_TOKEN`，仓库里没有第二处要填写，也不需要再建个人访问令牌。这个令牌只能确认**公开**仓库。目录写成公开、但 GitHub 上已经是私有的仓库会返回 404，部署停在检查步骤；换一个能看见私有仓库的令牌也一样不能通过，因为检查要求接口返回的可见性是 public。把对应 `project.json` 改成 `"visibility": "private"` 和 `"disclosure": "summary-only"`，或者把 GitHub 仓库重新设为公开，然后重新发布。
 
 `content/`、模板、脚本和文档中，除 `content/downloads/` 中清单列出的简历会复制到 `site/downloads/` 外，其余不进入 Pages 上传目录；但它们都属于公开仓库，仍然可以被查看。只提交计划公开的资料：经确认对外发布的简历成品可以放入 `content/downloads/files/`；简历草稿、聊天导出、内部文档、凭据、账号配置与敏感截图不放进这个仓库。
 

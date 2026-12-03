@@ -18,9 +18,10 @@
   "category": "security",
   "group": "engineering",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
-  "order": 160
+  "order": 160,
+  "disclosure": "summary-only"
 }

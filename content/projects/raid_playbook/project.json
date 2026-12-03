@@ -19,7 +19,7 @@
   "sub_category": "planning",
   "group": "wow",
   "kind": "source",
-  "visibility": "public",
+  "visibility": "private",
   "fork": false,
   "archived": false,
   "legacy": false,
@@ -37,5 +37,6 @@
       "Member task HUD and Chinese voice reminders"
     ]
   },
-  "order": 50
+  "order": 50,
+  "disclosure": "summary-only"
 }

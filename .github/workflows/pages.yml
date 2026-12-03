@@ -37,6 +37,8 @@ jobs:
           persist-credentials: false
       - name: Validate disclosure and public repository visibility
         env:
+          # Built-in token for this workflow. It is already passed here.
+          # Do not add a personal access token: this step only accepts repositories the API reports as public.
           STUDIO_GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/check_public_catalog.py
       - name: Build profile and project modules
